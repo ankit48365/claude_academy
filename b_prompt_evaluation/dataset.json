@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS region from an S3 bucket URI in the format 's3://bucket-name/key/path'. The function should return the region if it can be determined from the bucket, or 'us-east-1' as default if the region is not specified in the URI."
+  },
+  {
+    "task": "Create a JSON object that represents an AWS IAM policy allowing a principal to perform GetObject and PutObject actions only on S3 buckets with names starting with 'data-' and restricting access to requests from a specific IP address range (10.0.0.0/8)."
+  },
+  {
+    "task": "Write a regular expression that matches valid AWS CloudFormation stack names. Stack names must start with a letter or number, can contain hyphens, and be 1-128 characters long. They cannot contain spaces or special characters other than hyphens."
+  }
+]
